@@ -1,0 +1,9 @@
+{
+  "name": "pins-quote-desk-bower",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PINS Quote Desk, synthetic training app, front-end packages managed with Bower 1.4",
+  "dependencies": {
+    "jquery": "1.11.1"
+  }
+}

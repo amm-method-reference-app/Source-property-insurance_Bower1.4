@@ -1,0 +1,1 @@
+jquery-1.11.1.min.js: official download from code.jquery.com (MIT), unmodified. It stands in for what `bower install` would fetch into web/bower_components. SHA-256 540BC6DEC1DD4B92EA4D3FB903F69EABF6D919AFD48F4E312B163C28CFF0F441.
